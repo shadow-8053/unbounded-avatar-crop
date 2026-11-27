@@ -1,0 +1,136 @@
+.unbounded-avatar-crop-settings .uac-setting-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 8px 0;
+}
+
+.unbounded-avatar-crop-settings .uac-fill-inputs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.unbounded-avatar-crop-settings .uac-fill-inputs select {
+    flex: 1;
+}
+
+.unbounded-avatar-crop-settings .uac-hint {
+    margin: 8px 0 0;
+    opacity: 0.8;
+    line-height: 1.35;
+}
+
+.popup-crop-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.uac-toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px 10px;
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255, 255, 255, 0.2));
+    border-radius: 6px;
+    background: var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.25));
+    color: var(--SmartThemeBodyColor, #eee);
+    font-size: 12px;
+}
+
+.uac-toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+}
+
+.uac-btn {
+    padding: 3px 8px;
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255, 255, 255, 0.25));
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    font-size: 12px;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.uac-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.uac-btn.uac-active {
+    border-color: var(--SmartThemeQuoteColor, #4a90e2);
+    background: rgba(74, 144, 226, 0.28);
+    font-weight: 600;
+}
+
+.uac-sep {
+    width: 1px;
+    height: 18px;
+    margin: 0 2px;
+    background: var(--SmartThemeBorderColor, rgba(255, 255, 255, 0.2));
+}
+
+.uac-inline-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.uac-inline-select {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.uac-select {
+    padding: 2px 6px;
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255, 255, 255, 0.25));
+    border-radius: 4px;
+    background: var(--SmartThemeBlurTintColor, rgba(0, 0, 0, 0.35));
+    color: inherit;
+    font-size: 12px;
+}
+
+.uac-color-input {
+    width: 26px;
+    height: 22px;
+    padding: 0;
+    border: 1px solid var(--SmartThemeBorderColor, rgba(255, 255, 255, 0.25));
+    border-radius: 4px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.uac-dims-readout {
+    margin-left: auto;
+    font-variant-numeric: tabular-nums;
+    opacity: 0.9;
+}
+
+.uac-oob-badge {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    background: rgba(235, 168, 52, 0.25);
+    border: 1px solid rgba(235, 168, 52, 0.6);
+    font-size: 11px;
+}
+
+/* Subtle checkerboard behind the cropper when cropping beyond image borders */
+.uac-out-of-bounds .cropper-wrap-box,
+.uac-out-of-bounds .cropper-view-box {
+    background-image:
+        linear-gradient(45deg, rgba(128, 128, 128, 0.22) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(128, 128, 128, 0.22) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(128, 128, 128, 0.22) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(128, 128, 128, 0.22) 75%);
+    background-size: 16px 16px;
+    background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}

@@ -1,0 +1,12 @@
+{
+  "display_name": "Unbounded Avatar Crop",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "shadow-8053",
+  "version": "1.0.0",
+  "homePage": "https://github.com/shadow-8053/unbounded-avatar-crop",
+  "auto_update": true
+}

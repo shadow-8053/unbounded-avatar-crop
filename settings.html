@@ -1,0 +1,57 @@
+<div class="unbounded-avatar-crop-settings">
+    <div class="inline-drawer">
+        <div class="inline-drawer-toggle inline-drawer-header">
+            <b>Unbounded Avatar Crop</b>
+            <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+        </div>
+        <div class="inline-drawer-content">
+            <label class="checkbox_label" for="uac_enabled">
+                <input id="uac_enabled" type="checkbox" />
+                <span>Enable Unbounded Avatar Crop</span>
+            </label>
+
+            <div class="uac-setting-row">
+                <label for="uac_default_ratio">Default aspect ratio</label>
+                <select id="uac_default_ratio" class="text_pole">
+                    <option value="free">Free (unconstrained)</option>
+                    <option value="original">Original image ratio</option>
+                    <option value="2:3">2:3 (SillyTavern default)</option>
+                    <option value="1:1">1:1 (Square)</option>
+                    <option value="3:4">3:4</option>
+                    <option value="4:3">4:3</option>
+                    <option value="16:9">16:9</option>
+                    <option value="9:16">9:16</option>
+                </select>
+            </div>
+
+            <label class="checkbox_label" for="uac_keep_full_dims">
+                <input id="uac_keep_full_dims" type="checkbox" />
+                <span>Keep full dimensions (disable 512&times;768 resize cap)</span>
+            </label>
+
+            <label class="checkbox_label" for="uac_allow_out_of_bounds">
+                <input id="uac_allow_out_of_bounds" type="checkbox" />
+                <span>Allow cropping beyond image borders</span>
+            </label>
+
+            <div class="uac-setting-row">
+                <label for="uac_fill_mode">Out-of-bounds padding fill</label>
+                <div class="uac-fill-inputs">
+                    <select id="uac_fill_mode" class="text_pole">
+                        <option value="transparent">Transparent (PNG)</option>
+                        <option value="solid">Solid color</option>
+                        <option value="blur">Blurred image</option>
+                    </select>
+                    <input id="uac_fill_color" type="color" value="#000000" title="Padding fill color" />
+                </div>
+            </div>
+
+            <p class="uac-hint">
+                <small>
+                    Note: SillyTavern's built-in <b>User Settings &rarr; Character Handling &rarr; Never resize avatars</b>
+                    skips the crop dialog altogether. Leave it unchecked to use this cropper.
+                </small>
+            </p>
+        </div>
+    </div>
+</div>
